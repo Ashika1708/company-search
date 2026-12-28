@@ -1,0 +1,62 @@
+{
+  "sourceFile": "companies.csv",
+  "sourceEncoding": "UTF-8 with BOM",
+  "sourceRecordCount": 600,
+  "jsonRecordCount": 600,
+  "recordCountMatches": true,
+  "sourceColumns": [
+    "company_number",
+    "name",
+    "old_name",
+    "state",
+    "incorporated",
+    "status",
+    "paid_up_capital_inr"
+  ],
+  "uniqueCompanyNumbers": 600,
+  "duplicateCompanyNumberValues": 0,
+  "missingCompanyNames": 0,
+  "missingCompanyNumbers": 0,
+  "companiesWithFormerNames": 90,
+  "uniqueStates": 10,
+  "stateCounts": {
+    "Delhi": 70,
+    "Gujarat": 67,
+    "Karnataka": 62,
+    "Kerala": 52,
+    "Maharashtra": 60,
+    "Rajasthan": 65,
+    "Tamil Nadu": 52,
+    "Telangana": 45,
+    "Uttar Pradesh": 70,
+    "West Bengal": 57
+  },
+  "uniqueStatuses": 4,
+  "statusCounts": {
+    "Active": 339,
+    "Amalgamated": 91,
+    "Strike Off": 85,
+    "Under Liquidation": 85
+  },
+  "uniqueRegisteredCompanyNames": 424,
+  "repeatedNameGroups": 132,
+  "recordsInRepeatedNameGroups": 308,
+  "extraOccurrencesInRepeatedNameGroups": 176,
+  "missingValuesByColumn": {
+    "company_number": 0,
+    "name": 0,
+    "old_name": 510,
+    "state": 0,
+    "incorporated": 0,
+    "status": 0,
+    "paid_up_capital_inr": 0
+  },
+  "incorporationDateMin": "1985-01-05",
+  "incorporationDateMax": "2024-12-17",
+  "validationNotes": [
+    "company_number is preserved as a string",
+    "paid_up_capital_inr is represented as an integer because all source values are whole numbers",
+    "old_name is converted to previousNames array; blank values become []",
+    "No source columns exist for CIN, LLPIN, company type, or registered office"
+  ]
+}
